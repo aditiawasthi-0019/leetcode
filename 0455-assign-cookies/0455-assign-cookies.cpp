@@ -14,13 +14,12 @@ public:
         {
             if (s[r] >= g[l])
             {
-                ct++;
                 l++;
             }
 
             r++;
         }
 
-        return ct;
+        return l;
     }
 };
